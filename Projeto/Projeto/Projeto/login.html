@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiverso</title>
+
+    <link rel="stylesheet" href="./src/styles/reset.css">
+    <link rel="stylesheet" href="./src/styles/style.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Jaldi' rel='stylesheet'>
+
+</head>
+
+<body>
+
+    <header>
+        <a href="./index.html">
+            <img src="./src/assets/images/logo.svg" alt="Imagem logo">
+        </a>
+        <div class="search-bar">
+            <input type="search" id="campo-pesquisa" name="q" placeholder="Buscar eventos">
+            <img src="./src/assets/images/lupa-icon.svg" alt="Lupa amarela icone">
+        </div>
+
+        <div class="itens">
+            <a href="./login.html">
+                <img src="./src/assets/images/b-calendário.svg" alt="Calendário azul icone">
+            </a>
+            <a href="./login.html">
+                <img src="./src/assets/images/b-heart.svg" alt="Coração azul icone">
+            </a>
+            <a href="./login.html">
+                <img src="./src/assets/images/perfil.svg" alt="Perfil icone">
+            </a>
+        </div>
+    </header>
+
+
+    <main class="pag-login">
+        <div class="conteudo">
+            <h1>Bem Vindo de volta!</h1>
+            <h3>Email</h3>
+            <input type="email" placeholder="Email">
+
+            <h3>Senha</h3>
+            <input type="password" placeholder="Senha">
+
+            <div class="checkbox">
+                <input type="checkbox">
+                <small>Eu li e concordo com os <a style="text-decoration: underline;" href="">termos &
+                        política</a></small>
+            </div>
+
+            <button>Login</button>
+
+            <div class="ou">
+                <hr>
+                <p>Ou</p>
+                <hr>
+            </div>
+
+            <div class="login">
+                <a href="">
+                    <img src="./src/assets/images/google-logo.svg" alt="google logo">
+                    <p>Entre com Google</p>
+                </a>
+
+                <a href="">
+                    <img src="./src/assets/images/apple-logo.svg" alt="apple logo">
+                    <p>Entre com Apple</p>
+                </a>
+            </div>
+            <div class="nao-tem-conta">
+                <p>Ainda não possui uma conta?</p>
+                <a href="./cadastro.html"> Cadastre-se</a>
+            </div>
+        </div>
+        
+        <img src="./src/assets/images/event-geek.svg" alt="evento geek">
+        
+    </main>
+
+        <footer>
+        <div class="binder">
+            <div class="multiverso">
+                <img src="./src/assets/images/logo.svg" alt="Imagem logo">
+                <h5>Multiverso</h5>
+            </div>
+            <p>Seu guia definitivo para os <br>melhores eventos geeks em São <br>Paulo.</p>
+        </div>
+        <div class="ver-todos">
+            <p>VER TODOS</p>
+            <a href="./todos.html">Eventos</a>
+            <a href="./login.html">Calendário</a>
+            <a href="./login.html">Favoritos</a>
+            <a href="./sobre.html">Sobre</a>
+        </div>
+        <div class="ajuda">
+            <p>AJUDA</p>
+            <p>Perguntas Frequentes</p>
+            <p>Fale Conosco</p>
+            <p>Política de Privacidade</p>
+            <p>Termos de Uso</p>
+        </div>
+        <div class="redes">
+            <p>REDES SOCIAIS</p>
+            <div class="redes-sociais" >
+                <a href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%3Flocale%3Dpt_BR" target="_blank" rel="noopener noreferrer">
+                    <img src="./src/assets/images/facebook-icon.svg" alt="logo facebook">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="./src/assets/images/instagram-icon.svg" alt="logo instagram">
+                </a>
+                <a href="https://x.com/?lang=pt" target="_blank" rel="noopener noreferrer">
+                    <img src="./src/assets/images/x-icon.svg" alt="logo do twitter">
+                </a>
+            </div>
+        </div>
+    </footer>
+<div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+</body>
+
+</html>
